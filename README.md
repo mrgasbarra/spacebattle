@@ -7,12 +7,12 @@ This is a simple battle game where the player and enemy both start with 100 heal
 - Player and enemy start with 100 health
 - Tracks active game state and end results
 - Fire button during gameplay
-- Restart button after game ends
+- Restart button after game ends    
 - Random damage within a prop-based range
 - Default prop values included
 - Displays a win, loss, or draw message
 - Reset function restores starting state
-
+    
 ## Rules
 - Both characters begin with 100 health
 - Clicking Fire deals random damage to both

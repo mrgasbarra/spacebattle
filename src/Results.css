@@ -1,0 +1,29 @@
+.results-container {
+  margin: 25px auto;   /* centers horizontally */
+  width: 98%;
+  padding: 15px 0px;
+
+  background-color: #161b22;
+  border: 2px solid #30363d;
+  
+
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.win {
+  color: limegreen;
+}
+
+.lose {
+  color: crimson;
+}
+
+.draw {
+  color: orange;
+}
+
+.playing {
+  color: #c9d1d9; /* neutral gray */
+}
